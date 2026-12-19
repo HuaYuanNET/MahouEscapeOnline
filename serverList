@@ -11,11 +11,11 @@
       "official": true
     },
     {
-      "id": "local",
-      "name": "本地开发服",
-      "region": "LOCAL",
-      "api": "http://127.0.0.1:8011",
-      "note": "本地开发"
+      "id": "main",
+      "name": "通过安全审查的社区服务器可申请添加到服务器列表",
+      "region": "",
+      "api": "https://mahou-escape-online-public-server.me.net.co",
+      "note": "",
     }
   ]
 }
