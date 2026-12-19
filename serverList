@@ -5,7 +5,7 @@
     {
       "id": "main",
       "name": "公共服务器",
-      "region": "CN",
+      "region": "GLOBAL",
       "api": "https://mahou-escape-online-public-server.me.net.co",
       "note": "主服",
       "official": true
