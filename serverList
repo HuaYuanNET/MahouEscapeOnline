@@ -1,1 +1,21 @@
-
+{
+  "version": 1,
+  "updated": "2026-12-19",
+  "servers": [
+    {
+      "id": "main",
+      "name": "公共服务器",
+      "region": "CN",
+      "api": "https://",
+      "note": "主服",
+      "official": true
+    },
+    {
+      "id": "local",
+      "name": "本地开发服",
+      "region": "LOCAL",
+      "api": "http://127.0.0.1:8011",
+      "note": "本地开发"
+    }
+  ]
+}
