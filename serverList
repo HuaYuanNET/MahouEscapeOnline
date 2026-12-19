@@ -15,14 +15,14 @@
       "name": "社区服-大陆访问优化",
       "region": "CN",
       "api": "https://mahou-escape-online-community-server-cn-guangzhou.me.net.co/",
-      "note": "",
-    }
+      "note": ""
+    },
     {
       "id": "z",
       "name": "通过安全审查的社区服务器可申请添加到服务器列表",
       "region": "",
       "api": "https://mahou-escape-online-public-server.me.net.co",
-      "note": "",
+      "note": ""
     }
   ]
 }
